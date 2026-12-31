@@ -1,0 +1,7 @@
+# Private photographs
+data/source-photo.*
+data/source-prepped.png
+
+# Python cache
+__pycache__/
+*.pyc
