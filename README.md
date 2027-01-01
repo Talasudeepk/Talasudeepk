@@ -50,10 +50,12 @@
 
 #### Projects
 
-- `./` **[heart-disease-prediction](https://github.com/Talasudeepk/heart-disease-prediction)**  
-- `./` **[LUMIQ](https://github.com/Talasudeepk/LUMIQ)**  
-- `./` **[Nutritrack](https://github.com/Talasudeepk/Nutritrack)**  
-- `./` **[Resume Parser](https://github.com/Talasudeepk/Resume_Parser)**
+| Project |
+| --- |
+| [heart-disease-prediction](https://github.com/Talasudeepk/heart-disease-prediction) |
+| [LUMIQ](https://github.com/Talasudeepk/LUMIQ) |
+| [Nutritrack](https://github.com/Talasudeepk/Nutritrack) |
+| [Resume Parser](https://github.com/Talasudeepk/Resume_Parser) |
 
 <details>
 <summary><sub>How to read this</sub></summary>
