@@ -19,11 +19,9 @@
 #### Projects
 
 - `./` **[heart-disease-prediction](https://github.com/Talasudeepk/heart-disease-prediction)**  
-  <sub>Jupyter Notebook</sub>
-- `./` **[SOA_ENDSEM](https://github.com/Talasudeepk/SOA_ENDSEM)**  
-- `./` **[AWS](https://github.com/Talasudeepk/AWS)**  
-- `./` **[BIS_Project](https://github.com/Talasudeepk/BIS_Project)**  
-  <sub>TypeScript</sub>
+- `./` **[LUMIQ](https://github.com/Talasudeepk/LUMIQ)**  
+- `./` **[Nutritrack](https://github.com/Talasudeepk/Nutritrack)**  
+- `./` **[Resume Parser](https://github.com/Talasudeepk/Resume_Parser)**
 
 <details>
 <summary><sub>How to read this</sub></summary>
