@@ -20,8 +20,8 @@
   <img alt="A split terminal. Projects: heart-disease-prediction, SOA_ENDSEM, AWS, BIS_Project. Contributions by month: FEB 5, MAR 5, APR 19, MAY 2, JUN 1, JUL 6, AUG 70, SEP 0, OCT 4, NOV 2, DEC 4, JAN 1." src="./assets/phosphor-panel-light.svg" width="100%">
 </picture>
 </p>
-## About Me
 
+<b>ABOUT ME</b>
 <p align="center">
   <img src="./assets/about-me.svg" alt="About me: Currently building AI/ML solutions and exploring Generative AI applications. Open to collaborating on AI/ML projects, open-source contributions, and innovative hackathon projects. Looking for help with scalable AI systems and production-ready LLM applications. Learning Generative AI, LLMs, RAG, and Prompt Engineering. Ask me about Machine Learning, Deep Learning, Python, C++, and Data Structures and Algorithms. I’m a 3-star CodeChef programmer who enjoys solving complex problems, learning Japanese, and exploring photography." width="100%">
 </p>
