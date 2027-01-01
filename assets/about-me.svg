@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-label="About me terminal panel">
+  <defs>
+    <clipPath id="panel">
+      <rect width="1200" height="460" rx="16"/>
+    </clipPath>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" fill-opacity=".22"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#panel)">
+    <rect width="1200" height="460" fill="#04110B"/>
+    <rect width="1200" height="40" fill="#17442F" fill-opacity=".72"/>
+    <rect x="24" y="15" width="10" height="10" fill="#8DFFC0"/>
+    <text x="48" y="26" fill="#C9FFE0" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16">Talasudeepk: about me</text>
+    <g fill="none" stroke="#3F9C6C" stroke-width="2">
+      <path d="M1112 23h14"/>
+      <rect x="1142" y="15" width="12" height="12"/>
+      <path d="M1172 15l12 12m0-12l-12 12"/>
+    </g>
+
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+      <text x="34" y="78" fill="#3F9C6C" font-size="18" font-weight="700">$</text>
+      <text x="56" y="78" fill="#EAFFF3" font-size="18" font-weight="700">cat about-me.txt</text>
+
+      <path d="M600 100v318" stroke="#17442F" stroke-width="2"/>
+
+      <g fill="#8DFFC0" font-size="16" font-weight="700">
+        <text x="36" y="124">Currently working on</text>
+        <text x="36" y="226">Looking to collaborate on</text>
+        <text x="36" y="328">Looking for help with</text>
+        <text x="628" y="124">Currently learning</text>
+        <text x="628" y="226">Ask me about</text>
+        <text x="628" y="328">Fun fact</text>
+      </g>
+
+      <g fill="#EAFFF3" font-size="15">
+        <text x="36" y="153">Building AI/ML solutions and exploring</text>
+        <text x="36" y="175">Generative AI applications.</text>
+        <text x="36" y="255">AI/ML projects, open-source contributions,</text>
+        <text x="36" y="277">and innovative hackathon projects.</text>
+        <text x="36" y="357">Building scalable AI systems and</text>
+        <text x="36" y="379">production-ready LLM applications.</text>
+
+        <text x="628" y="153">Generative AI, LLMs, RAG, and Prompt</text>
+        <text x="628" y="175">Engineering.</text>
+        <text x="628" y="255">Machine Learning, Deep Learning, Python,</text>
+        <text x="628" y="277">C++, and Data Structures &amp; Algorithms.</text>
+        <text x="628" y="357">I’m a 3-star CodeChef programmer who</text>
+        <text x="628" y="379">enjoys solving complex problems, learning</text>
+        <text x="628" y="401">Japanese, and exploring photography.</text>
+      </g>
+
+      <rect y="424" width="1200" height="36" fill="#8DFFC0"/>
+      <text x="24" y="448" fill="#04110B" font-size="15" font-weight="700">[Talasudeepk]</text>
+      <text x="1176" y="448" fill="#04110B" font-size="15" font-weight="700" text-anchor="end">AI/ML | Generative AI | Open Source</text>
+    </g>
+
+    <rect width="1200" height="460" fill="url(#scanlines)"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="458" rx="15" fill="none" stroke="#3F9C6C" stroke-width="2"/>
+</svg>
