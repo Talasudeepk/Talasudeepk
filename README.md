@@ -21,7 +21,14 @@
 </picture>
 </p>
 
-<b>ABOUT ME</b>
+#### Contribution heatmap
+
+<p align="center">
+  <img src="./assets/contribution-heatmap.svg" alt="GitHub contribution heatmap for the past year" width="100%">
+</p>
+
+## About Me
+
 <p align="center">
   <img src="./assets/about-me.svg" alt="About me: Currently building AI/ML solutions and exploring Generative AI applications. Open to collaborating on AI/ML projects, open-source contributions, and innovative hackathon projects. Looking for help with scalable AI systems and production-ready LLM applications. Learning Generative AI, LLMs, RAG, and Prompt Engineering. Ask me about Machine Learning, Deep Learning, Python, C++, and Data Structures and Algorithms. I’m a 3-star CodeChef programmer who enjoys solving complex problems, learning Japanese, and exploring photography." width="100%">
 </p>
