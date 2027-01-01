@@ -4801,4 +4801,17 @@
       <title>2026-12-31: Level 0</title>
     </rect>
     
+
+    <rect x="877" y="115"
+          width="12" height="12"
+          rx="2"
+          fill="#0E4429">
+      <animate attributeName="opacity"
+               from="0" to="1"
+               begin="2.08s"
+               dur="0.4s"
+               fill="freeze"/>
+      <title>2027-01-01: Level 1</title>
+    </rect>
+    
 </svg>
