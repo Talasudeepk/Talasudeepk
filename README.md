@@ -7,7 +7,7 @@
 
 <p align="center"><b>Talasu_Deepak</b></p>
 <p align="center">
-  <a href="https://portfolio-neon-theta-82.vercel.app/" title="Visit my portfolio">
+  <a href="https://ai-portfolio-chi-livid.vercel.app/" title="Visit my portfolio">
     <img src="./assets/portfolio-button.svg" alt="Visit My Portfolio" width="220">
   </a>
 </p>
